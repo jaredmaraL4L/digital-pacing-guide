@@ -1,4 +1,4 @@
-Designed for Learn4Life Schools. Curriculum comes from the AVI charter. Ideas for future development:  
+Designed for Learn4Life Schools. Curriculum comes from the AVI charter. Potential future features:  
   
 - Select the next course if a course is finished before month end  
 - Skip units feature (if a student has completed units out of order)  
@@ -11,3 +11,4 @@ Designed for Learn4Life Schools. Curriculum comes from the AVI charter. Ideas fo
 - Portfolio feature - tabs at the bottom of the application allow teachers to select different students on their roster, and each tab has a fresh, saved copy of the pacing guide. Should also include the ability to save progress and return later  
 - Export as Google Sheet or Excel 
 - Paper Packet feature - changes appointment day feature if selected, forces courses in this mode to only be turned in on appointment day without hindering course progress
+- Data+Design Integration
