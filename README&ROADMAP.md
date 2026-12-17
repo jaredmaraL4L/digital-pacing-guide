@@ -12,3 +12,4 @@ Designed for Learn4Life Schools. Curriculum comes from the AVI charter. Potentia
 - Export as Google Sheet or Excel 
 - Paper Packet feature - changes appointment day feature if selected, forces courses in this mode to only be turned in on appointment day without hindering course progress
 - Data+Design Integration
+- Admin feature: ability to add, modify, or remove courses in the database without needing to dive into the code. Used for yearly curriculum updates and to port this system to other charters
