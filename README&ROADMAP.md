@@ -9,4 +9,4 @@ Designed for Learn4Life Schools. Curriculum comes from the AVI charter. Ideas fo
 - A counter of estimated complete units at the end of the LP  
 - Set a credit limit for the LP of 12 or 16 units. If more credits are scheduled, the guide slows some units down to accommodate
 - Portfolio feature - tabs at the bottom of the application allow teachers to select different students on their roster, and each tab has a fresh, saved copy of the pacing guide. Should also include the ability to save progress and return later  
-- Export as Google Sheet  
+- Export as Google Sheet or Excel 
